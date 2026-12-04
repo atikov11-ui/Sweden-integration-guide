@@ -1,0 +1,1 @@
+This project is dedicated to helping Ukrainian migrants and newcomers integrate into Swedish society through outdoor lifestyle and nature exploration. By sharing guides, videos, and tips on activities like cycling, running, and hiking, we aim to support physical and mental well-being during the resettlement process.
